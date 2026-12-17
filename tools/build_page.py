@@ -170,7 +170,7 @@ def armar(principal, archivo="index.html", titulo="El Nuevo Cronista — Propues
 
     necros = [i for i, n in enumerate(N) if "Necrológicas" in n["cats"]]
     necro_html = "".join(
-        f'<li><a href="{N[i]["link"]}"><span class="necro__cruz" aria-hidden="true">†</span>'
+        f'<li><a href="{N[i]["link"]}">'
         f'{esc(N[i]["titulo"].replace(" Q.E.P.D.", ""))}</a><span>{fecha(N[i]["fecha"])} · Q.E.P.D.</span></li>'
         for i in necros)
 

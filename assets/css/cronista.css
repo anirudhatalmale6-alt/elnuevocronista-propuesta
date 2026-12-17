@@ -185,7 +185,6 @@ h1,h2,h3,h4{margin:0;font-family:var(--cond);font-weight:800;line-height:1.08;le
 .necro a{display:block;font-family:var(--serif);font-size:16.5px;font-weight:600;line-height:1.3}
 .necro a:hover{text-decoration:underline}
 .necro span{display:block;margin-top:2px;font-family:var(--cond);font-size:13.5px;color:var(--gris-cl)}
-.necro__cruz{color:var(--gris);margin-right:5px}
 
 .lat-avisos{display:flex;flex-direction:column;gap:20px}
 
