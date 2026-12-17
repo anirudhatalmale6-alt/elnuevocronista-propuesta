@@ -190,7 +190,7 @@ def armar(principal, archivo="index.html", titulo="El Nuevo Cronista — Propues
 <meta name="theme-color" content="#1A1A1C">
 <link rel="preload" href="assets/fonts/Anton-latin-1Ptgg87LROyAm3Kz-C8.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/cronista.css">
+<link rel="stylesheet" href="assets/css/cronista.css?v=3">
 </head>
 <body>
 
@@ -232,12 +232,20 @@ def armar(principal, archivo="index.html", titulo="El Nuevo Cronista — Propues
   <div class="cuerpo">
     <div class="principal">{principal}</div>
 
-    <aside class="lateral" aria-label="Edición impresa, necrológicas y avisos">
+    <aside class="lateral" aria-label="Edición impresa, La columna del Vasco, necrológicas y avisos">
       <section class="modulo impresa">
         <h2 class="modulo__t">Edición impresa</h2>
         <a class="impresa__tapa" href="#"><img src="assets/img/tapa-1678.webp" width="560" height="854" alt="Tapa de la edición impresa Nº 1.678" loading="lazy"></a>
         <p class="impresa__dato"><b>Nº 1.678</b> · 12 de octubre de 2026</p>
         <a class="btn" href="#">Ver la edición</a>
+      </section>
+      <section class="modulo vasco">
+        <h2 class="modulo__t">La columna del Vasco</h2>
+        <a class="vasco__nota" href="#">
+          <img class="vasco__foto" src="assets/img/vasco.webp" width="240" height="240" alt="El Vasco" loading="lazy">
+          <span class="vasco__txt"><span class="vasco__titulo">Título de la última columna</span><span class="vasco__fecha">Ejemplo · se actualiza con cada columna nueva</span></span>
+        </a>
+        <a class="btn" href="#">Leer la columna</a>
       </section>
       <section class="modulo">
         <h2 class="modulo__t">Necrológicas</h2>
