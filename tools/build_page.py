@@ -190,7 +190,7 @@ def armar(principal, archivo="index.html", titulo="El Nuevo Cronista — Propues
 <meta name="theme-color" content="#1A1A1C">
 <link rel="preload" href="assets/fonts/Anton-latin-1Ptgg87LROyAm3Kz-C8.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/cronista.css?v=4">
+<link rel="stylesheet" href="assets/css/cronista.css?v=5">
 </head>
 <body>
 
@@ -272,6 +272,11 @@ def armar(principal, archivo="index.html", titulo="El Nuevo Cronista — Propues
     <div>
       <div class="pie__logo">{logo("#5A5A60")}</div>
       <p class="pie__lema">Semanario de Mercedes · Provincia de Buenos Aires</p>
+      <p class="pie__edicion" id="pie-edicion"><b>Edición Nº 1686</b><span>Lunes 14 de diciembre de 2026</span></p>
+      <script>/* misma regla que el sitio: edición 1684 = lunes 30/11/2026, +1 cada lunes */
+      (function(){{var b=new Date(2026,10,30),h=new Date();h.setHours(0,0,0,0);var s=Math.max(0,Math.floor((h-b)/864e5/7)),p=new Date(b);p.setDate(b.getDate()+7*s);
+      var m=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+      document.getElementById('pie-edicion').innerHTML='<b>Edición Nº '+(1684+s)+'</b><span>Lunes '+p.getDate()+' de '+m[p.getMonth()]+' de '+p.getFullYear()+'</span>';}})();</script>
     </div>
     <div>
       <h4>El Nuevo Cronista</h4>
